@@ -80,7 +80,10 @@ Nach Freigabe der Website:
 ### Phase 5: DEPLOY
 Nach Approval:
 
-1. **GitHub Repo erstellen** (nur auf explizite Aufforderung):
+**→ APPROVAL GATE: Frage explizit: "Soll ich jetzt zu GitHub pushen? (ja/nein)"**
+Nur wenn der Nutzer explizit "ja" antwortet, führe den Push aus. Bei "nein" oder keiner klaren Antwort → STOPP.
+
+1. **GitHub Repo erstellen** (nur nach explizitem "ja"):
    ```bash
    gh repo create website-[dienstleister-slug] --public --source=. --push
    ```
